@@ -1,0 +1,19 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int t;
+    cin >> t;
+    while (t--) {
+        string binaryString;
+        cin >> binaryString;
+
+        if (binaryString.find("010") != string::npos || binaryString.find("101") != string::npos) {
+            cout << "Good" << endl;
+        } else {
+            cout << "Bad" << endl;
+        }
+    }
+
+    return 0;
+}
